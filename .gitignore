@@ -1,0 +1,11 @@
+# niklas-brandt local ignores (dd4e63)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
